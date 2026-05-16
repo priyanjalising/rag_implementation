@@ -1,0 +1,149 @@
+[
+  {
+    "query": "How does the system handle peak load?",
+    "strategy_a": {
+      "name": "Raw Vector Search",
+      "results": [
+        {
+          "rank": 1,
+          "text": "The distributed system handles peak load through horizontal scaling and auto-scaling policies. When CPU utilization exceeds 70%, new instances are automatically provisioned. The load balancer distribu...",
+          "similarity_score": 0.802,
+          "full_text": "The distributed system handles peak load through horizontal scaling and auto-scaling policies. When CPU utilization exceeds 70%, new instances are automatically provisioned. The load balancer distributes traffic across available instances using round-robin and least-connection algorithms. During sudden traffic spikes, a circuit breaker pattern prevents cascading failures by temporarily blocking requests to struggling services. Rate limiting at the API gateway ensures fair usage across tenants."
+        },
+        {
+          "rank": 2,
+          "text": "Database optimization includes read replicas for query-heavy workloads and sharding for write scalability. The primary database handles writes while replicas serve read requests, improving throughput ...",
+          "similarity_score": 0.68,
+          "full_text": "Database optimization includes read replicas for query-heavy workloads and sharding for write scalability. The primary database handles writes while replicas serve read requests, improving throughput by 400%. Automated failover ensures high availability with RTO under 30 seconds using consensus-based leader election. Connection pooling reduces overhead during peak traffic periods. Partitioning by customer ID allows horizontal scaling beyond single-node limits."
+        },
+        {
+          "rank": 3,
+          "text": "The caching mechanism implements a multi-tier strategy for optimal performance. Redis caches frequently accessed data with a TTL of 5 minutes and uses LRU eviction. CDN edge locations serve static ass...",
+          "similarity_score": 0.661,
+          "full_text": "The caching mechanism implements a multi-tier strategy for optimal performance. Redis caches frequently accessed data with a TTL of 5 minutes and uses LRU eviction. CDN edge locations serve static assets globally, reducing latency by 80%. An in-memory cache layer within each service reduces database roundtrips by 60%. Cache invalidation follows a publish-subscribe pattern to maintain consistency across nodes. Write-through and write-behind strategies are used depending on consistency requirements."
+        }
+      ]
+    },
+    "strategy_b": {
+      "name": "AI-Enhanced Retrieval",
+      "results": [
+        {
+          "rank": 1,
+          "text": "The distributed system handles peak load through horizontal scaling and auto-scaling policies. When CPU utilization exceeds 70%, new instances are automatically provisioned. The load balancer distribu...",
+          "similarity_score": 0.736,
+          "full_text": "The distributed system handles peak load through horizontal scaling and auto-scaling policies. When CPU utilization exceeds 70%, new instances are automatically provisioned. The load balancer distributes traffic across available instances using round-robin and least-connection algorithms. During sudden traffic spikes, a circuit breaker pattern prevents cascading failures by temporarily blocking requests to struggling services. Rate limiting at the API gateway ensures fair usage across tenants."
+        },
+        {
+          "rank": 2,
+          "text": "Database optimization includes read replicas for query-heavy workloads and sharding for write scalability. The primary database handles writes while replicas serve read requests, improving throughput ...",
+          "similarity_score": 0.669,
+          "full_text": "Database optimization includes read replicas for query-heavy workloads and sharding for write scalability. The primary database handles writes while replicas serve read requests, improving throughput by 400%. Automated failover ensures high availability with RTO under 30 seconds using consensus-based leader election. Connection pooling reduces overhead during peak traffic periods. Partitioning by customer ID allows horizontal scaling beyond single-node limits."
+        },
+        {
+          "rank": 3,
+          "text": "Grafana dashboards visualize these metrics for operations teams with predefined alerts. Distributed tracing with Jaeger identifies performance bottlenecks across service boundaries using OpenTelemetry...",
+          "similarity_score": 0.612,
+          "full_text": "Grafana dashboards visualize these metrics for operations teams with predefined alerts. Distributed tracing with Jaeger identifies performance bottlenecks across service boundaries using OpenTelemetry instrumentation. Alerting rules trigger automated responses for anomalous conditions, such as rolling back a faulty deployment."
+        }
+      ]
+    }
+  },
+  {
+    "query": "What are the security implications of the architecture?",
+    "strategy_a": {
+      "name": "Raw Vector Search",
+      "results": [
+        {
+          "rank": 1,
+          "text": "Security in the microservices architecture implements multiple layers of protection. JWT tokens validate user identity at the API gateway with configurable expiration times. Service-to-service communi...",
+          "similarity_score": 0.693,
+          "full_text": "Security in the microservices architecture implements multiple layers of protection. JWT tokens validate user identity at the API gateway with configurable expiration times. Service-to-service communication uses mTLS encryption with automatic certificate rotation. Database access follows the principle of least privilege, with each service having its own credentials and connection pool. Regular security audits and penetration testing identify potential vulnerabilities before they can be exploited."
+        },
+        {
+          "rank": 2,
+          "text": "Database access follows the principle of least privilege, with each service having its own credentials and connection pool. Regular security audits and penetration testing identify potential vulnerabi...",
+          "similarity_score": 0.679,
+          "full_text": "Database access follows the principle of least privilege, with each service having its own credentials and connection pool. Regular security audits and penetration testing identify potential vulnerabilities before they can be exploited. Secrets are managed via a dedicated vault service with audit logging."
+        },
+        {
+          "rank": 3,
+          "text": "API design follows the maturity model: Level 2 (REST with HTTP verbs) currently, moving to Level 3 (HATEOAS) for discoverability. OpenAPI 3.0 specifications are used for contract-first development. Gr...",
+          "similarity_score": 0.631,
+          "full_text": "API design follows the maturity model: Level 2 (REST with HTTP verbs) currently, moving to Level 3 (HATEOAS) for discoverability. OpenAPI 3.0 specifications are used for contract-first development. GraphQL federation combines multiple services into a unified gateway, reducing over-fetching. Versioning uses URI paths to maintain backward compatibility."
+        }
+      ]
+    },
+    "strategy_b": {
+      "name": "AI-Enhanced Retrieval",
+      "results": [
+        {
+          "rank": 1,
+          "text": "Database access follows the principle of least privilege, with each service having its own credentials and connection pool. Regular security audits and penetration testing identify potential vulnerabi...",
+          "similarity_score": 0.747,
+          "full_text": "Database access follows the principle of least privilege, with each service having its own credentials and connection pool. Regular security audits and penetration testing identify potential vulnerabilities before they can be exploited. Secrets are managed via a dedicated vault service with audit logging."
+        },
+        {
+          "rank": 2,
+          "text": "Security in the microservices architecture implements multiple layers of protection. JWT tokens validate user identity at the API gateway with configurable expiration times. Service-to-service communi...",
+          "similarity_score": 0.73,
+          "full_text": "Security in the microservices architecture implements multiple layers of protection. JWT tokens validate user identity at the API gateway with configurable expiration times. Service-to-service communication uses mTLS encryption with automatic certificate rotation. Database access follows the principle of least privilege, with each service having its own credentials and connection pool. Regular security audits and penetration testing identify potential vulnerabilities before they can be exploited."
+        },
+        {
+          "rank": 3,
+          "text": "API design follows the maturity model: Level 2 (REST with HTTP verbs) currently, moving to Level 3 (HATEOAS) for discoverability. OpenAPI 3.0 specifications are used for contract-first development. Gr...",
+          "similarity_score": 0.611,
+          "full_text": "API design follows the maturity model: Level 2 (REST with HTTP verbs) currently, moving to Level 3 (HATEOAS) for discoverability. OpenAPI 3.0 specifications are used for contract-first development. GraphQL federation combines multiple services into a unified gateway, reducing over-fetching. Versioning uses URI paths to maintain backward compatibility."
+        }
+      ]
+    }
+  },
+  {
+    "query": "How does the caching mechanism improve performance?",
+    "strategy_a": {
+      "name": "Raw Vector Search",
+      "results": [
+        {
+          "rank": 1,
+          "text": "The caching mechanism implements a multi-tier strategy for optimal performance. Redis caches frequently accessed data with a TTL of 5 minutes and uses LRU eviction. CDN edge locations serve static ass...",
+          "similarity_score": 0.827,
+          "full_text": "The caching mechanism implements a multi-tier strategy for optimal performance. Redis caches frequently accessed data with a TTL of 5 minutes and uses LRU eviction. CDN edge locations serve static assets globally, reducing latency by 80%. An in-memory cache layer within each service reduces database roundtrips by 60%. Cache invalidation follows a publish-subscribe pattern to maintain consistency across nodes. Write-through and write-behind strategies are used depending on consistency requirements."
+        },
+        {
+          "rank": 2,
+          "text": "Database optimization includes read replicas for query-heavy workloads and sharding for write scalability. The primary database handles writes while replicas serve read requests, improving throughput ...",
+          "similarity_score": 0.71,
+          "full_text": "Database optimization includes read replicas for query-heavy workloads and sharding for write scalability. The primary database handles writes while replicas serve read requests, improving throughput by 400%. Automated failover ensures high availability with RTO under 30 seconds using consensus-based leader election. Connection pooling reduces overhead during peak traffic periods. Partitioning by customer ID allows horizontal scaling beyond single-node limits."
+        },
+        {
+          "rank": 3,
+          "text": "Object storage (S3/GCS) serves as a data lake for batch analytics. Data is organized in Hive-partitioned Parquet files, optimized for columnar scans. Lifecycle policies transition cold data to archiva...",
+          "similarity_score": 0.709,
+          "full_text": "Object storage (S3/GCS) serves as a data lake for batch analytics. Data is organized in Hive-partitioned Parquet files, optimized for columnar scans. Lifecycle policies transition cold data to archival storage after 30 days. Pre-signed URLs provide secure temporary access for external systems. Multi-part uploads improve throughput for large objects."
+        }
+      ]
+    },
+    "strategy_b": {
+      "name": "AI-Enhanced Retrieval",
+      "results": [
+        {
+          "rank": 1,
+          "text": "The caching mechanism implements a multi-tier strategy for optimal performance. Redis caches frequently accessed data with a TTL of 5 minutes and uses LRU eviction. CDN edge locations serve static ass...",
+          "similarity_score": 0.843,
+          "full_text": "The caching mechanism implements a multi-tier strategy for optimal performance. Redis caches frequently accessed data with a TTL of 5 minutes and uses LRU eviction. CDN edge locations serve static assets globally, reducing latency by 80%. An in-memory cache layer within each service reduces database roundtrips by 60%. Cache invalidation follows a publish-subscribe pattern to maintain consistency across nodes. Write-through and write-behind strategies are used depending on consistency requirements."
+        },
+        {
+          "rank": 2,
+          "text": "Database optimization includes read replicas for query-heavy workloads and sharding for write scalability. The primary database handles writes while replicas serve read requests, improving throughput ...",
+          "similarity_score": 0.67,
+          "full_text": "Database optimization includes read replicas for query-heavy workloads and sharding for write scalability. The primary database handles writes while replicas serve read requests, improving throughput by 400%. Automated failover ensures high availability with RTO under 30 seconds using consensus-based leader election. Connection pooling reduces overhead during peak traffic periods. Partitioning by customer ID allows horizontal scaling beyond single-node limits."
+        },
+        {
+          "rank": 3,
+          "text": "The distributed system handles peak load through horizontal scaling and auto-scaling policies. When CPU utilization exceeds 70%, new instances are automatically provisioned. The load balancer distribu...",
+          "similarity_score": 0.648,
+          "full_text": "The distributed system handles peak load through horizontal scaling and auto-scaling policies. When CPU utilization exceeds 70%, new instances are automatically provisioned. The load balancer distributes traffic across available instances using round-robin and least-connection algorithms. During sudden traffic spikes, a circuit breaker pattern prevents cascading failures by temporarily blocking requests to struggling services. Rate limiting at the API gateway ensures fair usage across tenants."
+        }
+      ]
+    }
+  }
+]
